@@ -132,15 +132,22 @@ export default function FormRenderer({ form }: { form: FormDef }) {
   return (
     <div className="fm-scope">
       <div className="fm-shell" style={{ padding: '20px 16px 0' }}>
-        <div className="no-print" style={{ maxWidth: '210mm', margin: '0 auto 14px' }}>
-          <Link
-            href="/form"
-            className="fm-btn fm-btn-ghost fm-btn-sm"
-            style={{ textDecoration: 'none' }}
-          >
-            <ArrowLeft size={14} /> Semua form
-          </Link>
-        </div>
+        {/*
+          Daftar form hanya ditautkan dari form mentor. Form mahasiswa dibagikan
+          satu per satu lewat tautan langsung, supaya mahasiswa tidak ikut membuka
+          form kerja mentor seperti lembar koreksi dan laporan progres.
+        */}
+        {form.audience === 'Mentor' && (
+          <div className="no-print" style={{ maxWidth: '210mm', margin: '0 auto 14px' }}>
+            <Link
+              href="/form"
+              className="fm-btn fm-btn-ghost fm-btn-sm"
+              style={{ textDecoration: 'none' }}
+            >
+              <ArrowLeft size={14} /> Semua form
+            </Link>
+          </div>
+        )}
 
         <div className="fm-sheet">
           <header className="fm-head">
