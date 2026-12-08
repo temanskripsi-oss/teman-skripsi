@@ -5,7 +5,7 @@ import { FlaskConical, CheckCircle, Loader2, MessageCircle, Copy, Check, Tag, X 
 
 const INPUT = 'w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-[#0f766e]/30 focus:border-[#0f766e] transition-all placeholder:text-gray-400'
 
-const BASE_PRICE = 2_250_000
+const BASE_PRICE = 1_750_000
 const PRODUCT = 'mentoring-penelitian'
 const ADMIN_WA = '6289524785477'
 const ACCENT = '#0f766e'

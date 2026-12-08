@@ -33,9 +33,12 @@ export default function Footer() {
             <p className="text-white/60 text-xs font-semibold uppercase tracking-widest mb-4">Program</p>
             <div className="flex flex-col gap-2.5">
               {[
-                ['/fastrack', 'Fast Track Sempro'],
-                ['/mentoring-sempro', 'Mentoring Sempro'],
-                ['/mentoring-penelitian', 'Mentoring Sidang Akhir'],
+                ['/program/bestseller', 'Program Bimbel Bestseller'],
+                ['/program/judul-outline', 'Judul Skripsi & Outline'],
+                ['/program/reguler', 'Bimbel Reguler'],
+                ['/program/simulasi-sidang', 'Simulasi Sidang'],
+                ['/mentoring-sempro', 'Seminar Proposal'],
+                ['/mentoring-penelitian', 'Sidang Akhir Skripsi'],
               ].map(([href, label]) => (
                 <Link key={href} href={href}
                   className="text-white/40 hover:text-white text-sm transition-colors cursor-pointer">
@@ -49,7 +52,9 @@ export default function Footer() {
             <p className="text-white/60 text-xs font-semibold uppercase tracking-widest mb-4">Navigasi</p>
             <div className="flex flex-col gap-2.5">
               {[
-                ['/#produk', 'Produk'],
+                ['/#produk', 'Program'],
+                ['/roadmap', 'Roadmap Skripsi'],
+                ['/untuk-orang-tua', 'Untuk Orang Tua'],
                 ['/#testimoni', 'Alumni'],
                 ['/dashboard', 'Dashboard Client'],
                 ['/login', 'Masuk'],

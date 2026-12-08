@@ -4,14 +4,14 @@ import { createInvoice, getNextBatch } from '@/lib/mayar'
 
 const PRICES: Record<string, number> = {
   fastrack:               Number(process.env.FASTRACK_PRICE   ?? 500_000),
-  'mentoring-sempro':     Number(process.env.SEMPRO_PRICE     ?? 2_000_000),
-  'mentoring-penelitian': Number(process.env.PENELITIAN_PRICE ?? 2_250_000),
+  'mentoring-sempro':     Number(process.env.SEMPRO_PRICE     ?? 1_500_000),
+  'mentoring-penelitian': Number(process.env.PENELITIAN_PRICE ?? 1_750_000),
 }
 
 const PRODUCT_LABELS: Record<string, string> = {
-  fastrack:               'Fast Track Sempro',
-  'mentoring-sempro':     'Mentoring Privat Sempro',
-  'mentoring-penelitian': 'Mentoring Privat Bab 4–5',
+  fastrack:               'Program Bimbel Bestseller',
+  'mentoring-sempro':     'Seminar Proposal',
+  'mentoring-penelitian': 'Sidang Akhir Skripsi',
 }
 
 const ORDER_PREFIX: Record<string, string> = {
