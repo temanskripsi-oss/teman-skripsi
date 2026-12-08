@@ -5,7 +5,7 @@ import { Users, CheckCircle, Loader2, MessageCircle, Copy, Check, Tag, X } from 
 
 const INPUT = 'w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-[#2232dd]/30 focus:border-[#2232dd] transition-all placeholder:text-gray-400'
 
-const BASE_PRICE = 2_000_000
+const BASE_PRICE = 1_500_000
 const PRODUCT = 'mentoring-sempro'
 const ADMIN_WA = '6289524785477'
 

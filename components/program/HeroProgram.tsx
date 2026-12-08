@@ -21,7 +21,8 @@ interface Props {
   trusts: string[]
   accentColor?: string
   lightBg?: string
-  testimonial: HeroTestimonial
+  /** Opsional: halaman produk baru belum punya testimoni yang disetujui. */
+  testimonial?: HeroTestimonial
   photo?: string
 }
 
@@ -90,7 +91,7 @@ export default function HeroProgram({ badge, breadcrumb, headline, sub, price, o
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-xl"
               style={{ background: `linear-gradient(135deg, ${accentColor} 0%, #1E1B4B 100%)` }}>
               {photo ? (
-                <Image src={photo} alt={testimonial.name} fill className="object-cover object-top" sizes="(min-width: 1024px) 45vw, 100vw" priority />
+                <Image src={photo} alt={testimonial?.name ?? breadcrumb} fill className="object-cover object-top" sizes="(min-width: 1024px) 45vw, 100vw" priority />
               ) : (
                 <>
                   <div className="absolute inset-0 grid-bg-dark opacity-30" />
@@ -101,24 +102,26 @@ export default function HeroProgram({ badge, breadcrumb, headline, sub, price, o
               )}
             </div>
 
-            <div className="absolute -bottom-6 left-4 right-4 sm:left-6 sm:right-auto sm:w-72 bg-white rounded-xl shadow-lg border border-gray-100 p-4">
-              <div className="flex gap-0.5 mb-2">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} size={11} className="fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <p className="text-[#374151] text-xs leading-relaxed mb-3">&ldquo;{testimonial.quote}&rdquo;</p>
-              <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-full flex items-center justify-center text-white text-[11px] font-bold flex-shrink-0"
-                  style={{ background: accentColor }}>
-                  {testimonial.name.split(' ').map(n => n[0]).slice(0, 2).join('')}
+            {testimonial && (
+              <div className="absolute -bottom-6 left-4 right-4 sm:left-6 sm:right-auto sm:w-72 bg-white rounded-xl shadow-lg border border-gray-100 p-4">
+                <div className="flex gap-0.5 mb-2">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} size={11} className="fill-yellow-400 text-yellow-400" />
+                  ))}
                 </div>
-                <div>
-                  <p className="font-semibold text-[#1E1B4B] text-xs">{testimonial.name}</p>
-                  <p className="text-[#9CA3AF] text-[11px]">{testimonial.university}</p>
+                <p className="text-[#374151] text-xs leading-relaxed mb-3">&ldquo;{testimonial.quote}&rdquo;</p>
+                <div className="flex items-center gap-2.5">
+                  <div className="w-8 h-8 rounded-full flex items-center justify-center text-white text-[11px] font-bold flex-shrink-0"
+                    style={{ background: accentColor }}>
+                    {testimonial.name.split(' ').map(n => n[0]).slice(0, 2).join('')}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-[#1E1B4B] text-xs">{testimonial.name}</p>
+                    <p className="text-[#9CA3AF] text-[11px]">{testimonial.university}</p>
+                  </div>
                 </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
       </div>

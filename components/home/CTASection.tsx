@@ -1,4 +1,5 @@
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, MessageCircle } from 'lucide-react'
+import { waLink } from '@/lib/produk'
 
 export default function CTASection() {
   return (
@@ -18,17 +19,18 @@ export default function CTASection() {
           <span className="gradient-text-electric">Mulai hari ini.</span>
         </h2>
         <p className="text-white/50 text-lg mb-12 max-w-md mx-auto leading-relaxed">
-          Setiap hari yang kamu tunda adalah hari yang bisa kamu pakai untuk wisuda.
+          Cerita dulu kondisi skripsimu. Konsultasinya gratis, dan kamu nggak harus langsung ambil program.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="#produk"
+          <a href={waLink()} target="_blank" rel="noopener noreferrer"
             className="group inline-flex items-center gap-2.5 bg-white hover:bg-gray-50 text-[#1E1B4B] font-bold px-10 py-4 rounded-2xl text-lg transition-all duration-250 hover:shadow-2xl hover:shadow-white/10 hover:-translate-y-0.5 cursor-pointer">
-            Daftar Sekarang
+            <MessageCircle size={20} />
+            Konsultasi skripsi gratis
             <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
           </a>
-          <a href="https://wa.me/6289524785477" target="_blank" rel="noopener noreferrer"
+          <a href="#produk"
             className="inline-flex items-center gap-2 border border-white/20 hover:border-white/40 text-white/70 hover:text-white px-8 py-4 rounded-2xl text-base font-medium transition-all duration-250 cursor-pointer">
-            Konsultasi Dulu
+            Lihat semua program
           </a>
         </div>
         <p className="text-white/25 text-sm mt-8">Sudah membantu 1.200+ mahasiswa se-Indonesia</p>

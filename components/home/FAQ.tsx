@@ -10,7 +10,7 @@ const FAQS = [
   },
   {
     q: 'Berapa lama waktu yang dibutuhkan untuk menyelesaikan skripsi?',
-    a: 'Tergantung paket yang kamu pilih. Fastrack dirancang untuk menyelesaikan skripsi dalam 30 hari. Untuk Mentoring Sempro dan Penelitian, rata-rata alumni kami ACC dalam 4–8 minggu. Kecepatan juga tergantung konsistensi kamu dalam mengerjakan revisi.',
+    a: 'Itu berbeda-beda, dan sebagian besar di luar kendali kita: kecepatan dosen membalas, ketersediaan data, dan konsistensi kamu sendiri. Yang bisa kita pastikan adalah langkahnya. Di sesi pertama mentor membuatkan roadmap berisi target per minggu, jadi kamu selalu tahu apa yang harus dikerjakan sekarang.',
   },
   {
     q: 'Apakah mentor siap membantu kapan saja?',
@@ -22,11 +22,11 @@ const FAQS = [
   },
   {
     q: 'Bagaimana sistem pembayarannya?',
-    a: 'Pembayaran dilakukan langsung di website kami. Setelah pembayaran berhasil, kamu otomatis mendapatkan akses ke dashboard client — termasuk materi, jadwal, tugas, dan komunikasi dengan mentor. Tidak perlu konfirmasi manual, semua langsung aktif.',
+    a: 'Untuk paket privat, pembayaran bisa dilakukan langsung di website dan akses dashboard aktif otomatis setelah pembayaran berhasil. Untuk Bimbel Reguler, Bestseller, dan Simulasi Sidang, pendaftaran lewat WhatsApp dulu supaya jadwal sesinya bisa dicocokkan sejak awal.',
   },
   {
     q: 'Apakah ada garansi hasil?',
-    a: 'Masa aktif program sesuai paket yang kamu pilih. Kami mendampingi penuh selama periode tersebut — mentor siap, materi ada, jadwal bisa diatur. Hasil akhir sangat bergantung pada konsistensi kamu mengerjakan. Selama kamu aktif dan mau diajak maju, kami pastikan prosesnya semaksimal mungkin.',
+    a: 'Tidak ada, dan sebaiknya kamu curiga kalau ada yang menjanjikannya. Kelulusan ditentukan kampus dan dosen penguji, jadi itu bukan sesuatu yang bisa dijanjikan pihak mana pun di luar kampus. Yang kita janjikan: pendampingan sampai paketmu selesai, koreksi tertulis yang cepat tanpa perlu nunggu jadwal bimbingan, dan jadwal kerja yang jelas setiap minggu.',
   },
 ]
 
@@ -41,8 +41,8 @@ export default function FAQ() {
           {/* Left — accordion */}
           <div className="flex-1 min-w-0">
             <h2 className="text-3xl md:text-4xl font-bold text-[#1E1B4B] leading-tight mb-10">
-              Kenapa Pilih<br />
-              <span className="text-[#2232dd]">Teman Skripsi?</span>
+              Pertanyaan yang<br />
+              <span className="text-[#2232dd]">sering masuk</span>
             </h2>
 
             <div className="flex flex-col divide-y divide-gray-100">

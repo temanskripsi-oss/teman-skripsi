@@ -4,8 +4,8 @@ import { getNextBatch } from '@/lib/mayar'
 
 const PRICES: Record<string, number> = {
   fastrack:               Number(process.env.FASTRACK_PRICE   ?? 500_000),
-  'mentoring-sempro':     Number(process.env.SEMPRO_PRICE     ?? 2_000_000),
-  'mentoring-penelitian': Number(process.env.PENELITIAN_PRICE ?? 2_250_000),
+  'mentoring-sempro':     Number(process.env.SEMPRO_PRICE     ?? 1_500_000),
+  'mentoring-penelitian': Number(process.env.PENELITIAN_PRICE ?? 1_750_000),
 }
 
 const ORDER_PREFIX: Record<string, string> = {

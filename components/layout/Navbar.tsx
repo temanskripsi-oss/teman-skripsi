@@ -6,18 +6,16 @@ import Image from 'next/image'
 import { Menu, X, ChevronDown } from 'lucide-react'
 import { useHideOnScroll } from '@/hooks/useHideOnScroll'
 import { createClient } from '@/lib/supabase/client'
+import { PRODUK, waLink } from '@/lib/produk'
 
-const PROGRAM_LINKS = [
-  { href: '/fastrack', label: 'Fast Track Proposal Skripsi', desc: '30 hari, dari judul ke proposal ACC', badge: 'Terlaris', badgeColor: '#16a34a', badgeBg: '#f0fdf4' },
-  { href: '/mentoring-sempro', label: 'Mentoring Privat Sempro', desc: 'Bimbingan 1-on-1 sampai ACC Sempro', badge: 'Populer', badgeColor: '#2232dd', badgeBg: '#eff6ff' },
-  { href: '/mentoring-penelitian', label: 'Mentoring Privat Sidang Akhir', desc: 'Bab 4–5, analisis data sampai sidang' },
-]
-
-const WHY_LINKS = [
-  { href: '/#cara-kerja', label: 'Cara Kerja', desc: 'Tiga langkah menuju wisuda' },
-  { href: '/#alumni', label: 'Alumni', desc: 'Cerita mahasiswa yang sudah lulus' },
-  { href: '/#testimoni', label: 'Testimoni', desc: 'Kata mereka soal Teman Skripsi' },
-]
+const PROGRAM_LINKS = [...PRODUK]
+  .sort((a, b) => a.urutan - b.urutan)
+  .map((p) => ({
+    href: p.href,
+    label: p.nama,
+    desc: `${p.hargaTampil}${p.satuan ? ` ${p.satuan}` : ''} · ${p.posisi}`,
+    ...(p.badge ? { badge: p.badge, badgeColor: '#2232dd', badgeBg: '#eff6ff' } : {}),
+  }))
 
 function Dropdown({ label, items, onNavigate }: { label: string; items: typeof PROGRAM_LINKS; onNavigate?: () => void }) {
   const [open, setOpen] = useState(false)
@@ -100,7 +98,12 @@ export default function Navbar() {
               Home
             </Link>
             <Dropdown label="Program" items={PROGRAM_LINKS} />
-            <Dropdown label="Kenapa Kami" items={WHY_LINKS} />
+            <Link href="/roadmap" className="text-white/60 hover:text-white px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 hover:bg-white/8 cursor-pointer">
+              Roadmap
+            </Link>
+            <Link href="/untuk-orang-tua" className="text-white/60 hover:text-white px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 hover:bg-white/8 cursor-pointer">
+              Untuk Orang Tua
+            </Link>
             <Link href="/#faq" className="text-white/60 hover:text-white px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 hover:bg-white/8 cursor-pointer">
               FAQ
             </Link>
@@ -122,10 +125,10 @@ export default function Navbar() {
                 <Link href="/login" className="text-white/60 hover:text-white text-sm font-medium transition-colors cursor-pointer">
                   Masuk
                 </Link>
-                <Link href="/#produk"
-                  className="bg-[#2232dd] hover:bg-[#3d4fe8] text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:shadow-lg hover:shadow-[#2232dd]/30 cursor-pointer">
-                  Daftar Sekarang
-                </Link>
+                <a href={waLink()} target="_blank" rel="noopener noreferrer"
+                  className="bg-[#1faa59] hover:bg-[#19934d] text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:shadow-lg hover:shadow-[#1faa59]/30 cursor-pointer">
+                  Konsultasi Gratis
+                </a>
               </>
             )}
           </div>
@@ -152,13 +155,14 @@ export default function Navbar() {
               </Link>
             ))}
 
-            <p className="text-white/30 text-[11px] font-semibold uppercase tracking-widest px-4 pt-3 pb-1">Kenapa Kami</p>
-            {WHY_LINKS.map(item => (
-              <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)}
-                className="text-white/60 hover:text-white px-4 py-3 rounded-xl text-sm font-medium hover:bg-white/8 transition-all cursor-pointer">
-                {item.label}
-              </Link>
-            ))}
+            <Link href="/roadmap" onClick={() => setMenuOpen(false)}
+              className="text-white/60 hover:text-white px-4 py-3 rounded-xl text-sm font-medium hover:bg-white/8 transition-all cursor-pointer mt-2">
+              Roadmap
+            </Link>
+            <Link href="/untuk-orang-tua" onClick={() => setMenuOpen(false)}
+              className="text-white/60 hover:text-white px-4 py-3 rounded-xl text-sm font-medium hover:bg-white/8 transition-all cursor-pointer">
+              Untuk Orang Tua
+            </Link>
 
             <Link href="/#faq" onClick={() => setMenuOpen(false)}
               className="text-white/60 hover:text-white px-4 py-3 rounded-xl text-sm font-medium hover:bg-white/8 transition-all cursor-pointer mt-2">
@@ -183,10 +187,10 @@ export default function Navbar() {
                     className="flex-1 text-center border border-white/20 text-white/80 py-2.5 rounded-xl text-sm font-semibold cursor-pointer hover:bg-white/5 transition-colors">
                     Masuk
                   </Link>
-                  <Link href="/#produk" onClick={() => setMenuOpen(false)}
-                    className="flex-1 text-center bg-[#2232dd] text-white py-2.5 rounded-xl text-sm font-semibold cursor-pointer">
-                    Daftar
-                  </Link>
+                  <a href={waLink()} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}
+                    className="flex-1 text-center bg-[#1faa59] text-white py-2.5 rounded-xl text-sm font-semibold cursor-pointer">
+                    Konsultasi Gratis
+                  </a>
                 </>
               )}
             </div>

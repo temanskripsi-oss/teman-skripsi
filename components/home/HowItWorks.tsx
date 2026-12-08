@@ -1,7 +1,7 @@
 export default function HowItWorks() {
   const steps = [
-    { num: '01', color: '#2232dd', bg: '#eff6ff', title: 'Pilih program yang sesuai', desc: 'Fast Track untuk yang baru mulai, Mentoring Privat untuk pendampingan 1-on-1 yang intensif dan personal.' },
-    { num: '02', color: '#7C6FCD', bg: '#f5f3ff', title: 'Bimbingan personal bersama mentor', desc: 'Didampingi step by step dari judul sampai selesai oleh mentor yang sudah bantu 1.200+ mahasiswa.' },
+    { num: '01', color: '#2232dd', bg: '#eff6ff', title: 'Mulai dari konsultasi gratis', desc: 'Cerita dulu kondisi skripsimu lewat WhatsApp. Dari situ kita sarankan mulai dari mana: satu sesi reguler, program bulanan, atau paket privat tiga bulan.' },
+    { num: '02', color: '#7C6FCD', bg: '#f5f3ff', title: 'Jalan dengan roadmap dan satu mentor', desc: 'Sesi pertama menghasilkan roadmap berisi target per minggu. Setelah itu kamu dikawal satu mentor yang sama, lengkap dengan koreksi tertulis tiap naskah.' },
     { num: '03', color: '#16a34a', bg: '#f0fdf4', title: 'Selesai dan wisuda tepat waktu', desc: '1.200+ alumni sudah membuktikannya. Ada yang dari hampir DO jadi lulus dalam waktu kurang dari 1 bulan.' },
   ]
 
