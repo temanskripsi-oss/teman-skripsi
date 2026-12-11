@@ -47,16 +47,17 @@ export default function MaintenanceGate({ children }: { children: React.ReactNod
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-bold text-[#1E1B4B] leading-snug mb-3">
-            Websitenya lagi dibenahi
+            We&rsquo;re Under Maintenance
           </h1>
           <p className="text-[#636687] text-[15px] leading-relaxed mb-7">
-            Kami sedang merapikan isi halaman ini. Untuk sementara websitenya belum bisa dibuka, tapi
-            pendampingan skripsinya jalan terus seperti biasa.
+            Website kami sedang dalam proses pembaruan, jadi untuk sementara belum bisa diakses. Layanan
+            pendampingan skripsi tetap berjalan seperti biasa.
           </p>
 
           <div className="bg-[#f4f8ff] rounded-2xl px-5 py-4 mb-7">
             <p className="text-[#374151] text-sm leading-relaxed">
-              Mau tanya program, harga, atau mulai bimbingan? Langsung chat saja, dibalas oleh tim kami.
+              Ingin menanyakan program, biaya, atau mulai bimbingan? Silakan hubungi kami langsung. Tim kami
+              siap membantu.
             </p>
           </div>
 
@@ -71,7 +72,7 @@ export default function MaintenanceGate({ children }: { children: React.ReactNod
           </a>
           <p className="text-[#1E1B4B] text-sm font-semibold mt-3">{WA_TAMPIL}</p>
 
-          <p className="text-[#9CA3AF] text-xs mt-4">Terima kasih sudah menunggu.</p>
+          <p className="text-[#9CA3AF] text-xs mt-4">Terima kasih atas pengertiannya.</p>
         </div>
       </div>
     </div>
