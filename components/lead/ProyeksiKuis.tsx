@@ -6,7 +6,6 @@ import { ArrowRight, Lock } from 'lucide-react'
 import {
   DOSPEM,
   JAM,
-  KAMPUS,
   SEMESTER,
   TAHAP,
   bacaSrc,
@@ -296,7 +295,7 @@ export default function ProyeksiKuis() {
                 value={nama}
                 autoComplete="given-name"
                 onChange={(e) => setNama(e.target.value)}
-                placeholder="Mau dipanggil apa?"
+                placeholder="Siapa nama panggilanmu?"
               />
             </div>
             <div className="ld-field">
@@ -316,16 +315,10 @@ export default function ProyeksiKuis() {
               <input
                 id="p-kampus"
                 type="text"
-                list="daftar-kampus-proyeksi"
                 value={kampus}
                 onChange={(e) => setKampus(e.target.value)}
                 placeholder="Nama kampusmu"
               />
-              <datalist id="daftar-kampus-proyeksi">
-                {KAMPUS.map((k) => (
-                  <option key={k} value={k} />
-                ))}
-              </datalist>
             </div>
             <div className="ld-field">
               <label htmlFor="p-prodi">Prodi</label>

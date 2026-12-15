@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react'
 import { Check, PartyPopper } from 'lucide-react'
 import {
-  KAMPUS,
   SEMESTER,
   TAHAP,
   bacaSrc,
@@ -153,7 +152,7 @@ export default function KonsultasiForm() {
             value={nama}
             autoComplete="given-name"
             onChange={(e) => setNama(e.target.value)}
-            placeholder="Mau dipanggil apa?"
+            placeholder="Siapa nama panggilanmu?"
           />
         </div>
 
@@ -175,16 +174,10 @@ export default function KonsultasiForm() {
           <input
             id="kampus"
             type="text"
-            list="daftar-kampus"
             value={kampus}
             onChange={(e) => setKampus(e.target.value)}
             placeholder="Nama kampusmu"
           />
-          <datalist id="daftar-kampus">
-            {KAMPUS.map((k) => (
-              <option key={k} value={k} />
-            ))}
-          </datalist>
         </div>
 
         <div className="ld-field">
@@ -226,7 +219,7 @@ export default function KonsultasiForm() {
             maxLength={MAKS_CERITA}
             value={cerita}
             onChange={(e) => setCerita(e.target.value)}
-            placeholder="Lagi mentok di bagian apa?"
+            placeholder="Skripsinya lagi stuck di bagian apa?"
           />
           <p className="ld-hitung">
             {cerita.length}/{MAKS_CERITA}

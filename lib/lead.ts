@@ -20,15 +20,6 @@ export const TAHAP = [
 
 export const SEMESTER = ['6', '7', '8', '9', '10', '11', '12', '13', '14+'] as const
 
-export const KAMPUS = [
-  'Unila',
-  'UIN Raden Intan',
-  'Teknokrat',
-  'Darmajaya',
-  'UBL',
-  'Malahayati',
-] as const
-
 export const JAM = [
   { value: '<3', label: 'Kurang dari 3 jam' },
   { value: '3-7', label: '3-7 jam' },
