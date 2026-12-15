@@ -140,15 +140,10 @@ export default function ProyeksiKuis() {
           <p className="ld-angka" style={{ margin: 0 }}>{hasil.wisuda}</p>
         </div>
 
-        <p style={{ marginTop: 16 }}>
-          <strong style={{ color: 'var(--indigo)' }}>Penyebab utama:</strong> {hasil.penyebab}
-        </p>
+        <p style={{ marginTop: 16, fontWeight: 600, color: 'var(--indigo)' }}>{hasil.penyebab}</p>
 
         <div className="ld-kunci">
           <div className="ld-kunci-isi" aria-hidden="true">
-            <p style={{ fontWeight: 700, color: 'var(--indigo)', margin: '0 0 8px' }}>
-              Laporan lengkap (PDF)
-            </p>
             <p style={{ margin: '0 0 6px' }}>Timeline per tahap, dari posisimu sekarang sampai sidang.</p>
             <p style={{ margin: 0 }}>3 langkah yang bikin prosesmu lebih cepat.</p>
           </div>
@@ -162,14 +157,16 @@ export default function ProyeksiKuis() {
           <TombolWa
             href={waUrl(`Halo kak, aku ${nama.trim()}, minta laporan proyeksi wisudaku. Kode: ${kode}`)}
           >
-            Kirim laporan lengkap ke WA-ku
+            Minta laporan lengkap lewat WhatsApp
           </TombolWa>
         </div>
 
-        <p className="ld-catatan">Ini perkiraan berdasarkan jawabanmu, bukan jaminan.</p>
+        <p className="ld-catatan">
+          Angka ini perkiraan dari jawabanmu, bukan jaminan kelulusan.
+        </p>
 
         <p style={{ textAlign: 'center', marginTop: 22, fontSize: 14 }}>
-          Mau dibahas langsung?{' '}
+          Mau dibahas bareng mentor?{' '}
           <Link href="/konsultasi-gratis" className="ld-tautan">
             Daftar konsultasi gratis
           </Link>
@@ -215,11 +212,11 @@ export default function ProyeksiKuis() {
       isi: <Chips opsi={JAM} nilai={jam} onPilih={(v) => lanjut(setJam, v)} />,
     },
     4: {
-      tanya: 'Dospemmu gimana?',
+      tanya: 'Dospemmu gampang ditemui, nggak?',
       isi: <Chips opsi={DOSPEM} nilai={dospem} onPilih={(v) => lanjut(setDospem, v)} />,
     },
     5: {
-      tanya: 'Targetnya wisuda kapan?',
+      tanya: 'Target wisudamu kapan?',
       isi: (
         <>
           <select
@@ -247,7 +244,7 @@ export default function ProyeksiKuis() {
       ),
     },
     6: {
-      tanya: 'Hambatan terbesarmu?',
+      tanya: 'Apa hambatan terbesarmu sekarang?',
       isi: (
         <Chips
           opsi={HAMBATAN.map((h) => ({ value: h, label: h }))}
@@ -269,7 +266,7 @@ export default function ProyeksiKuis() {
       </div>
       <div className="ld-langkah">
         <span>
-          Pertanyaan {langkah} dari {TOTAL_LANGKAH}
+          Langkah {langkah} dari {TOTAL_LANGKAH}
         </span>
         <button type="button" className="ld-kembali" onClick={() => setLangkah((l) => l - 1)}>
           Kembali
@@ -283,8 +280,8 @@ export default function ProyeksiKuis() {
         </>
       ) : (
         <>
-          <h1 style={{ fontSize: 23, marginBottom: 6 }}>Hasilmu udah siap.</h1>
-          <p className="ld-sub">Isi data biar bisa kami kirim.</p>
+          <h1 style={{ fontSize: 23, marginBottom: 6 }}>Hasilnya udah siap</h1>
+          <p className="ld-sub">Isi datamu dulu ya, biar laporannya bisa kita kirim.</p>
 
           <form className="ld-kartu" onSubmit={onSubmit} noValidate>
             <div className="ld-field">
