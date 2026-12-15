@@ -70,8 +70,8 @@ export default function KonsultasiForm() {
     if (!prodi.trim()) return setGalat('Prodinya diisi dulu ya.')
     if (!semester) return setGalat('Pilih dulu kamu semester berapa.')
     if (!tahap) return setGalat('Pilih dulu skripsimu lagi di tahap apa.')
-    if (masalah.length === 0) return setGalat('Pilih minimal satu hal yang bikin pusing.')
-    if (!waktu) return setGalat('Pilih dulu enaknya konsultasi jam berapa.')
+    if (masalah.length === 0) return setGalat('Pilih minimal satu hal yang bikin pusing ya.')
+    if (!waktu) return setGalat('Pilih dulu enaknya konsultasi kapan.')
 
     setGalat('')
     setGagalKirim(false)
@@ -113,10 +113,10 @@ export default function KonsultasiForm() {
           <div className="ld-sukses-ikon">
             <PartyPopper size={24} />
           </div>
-          <h1 style={{ fontSize: 25 }}>Selamat, kamu udah terdaftar 🎉</h1>
+          <h1 style={{ fontSize: 25 }}>Selamat, kamu udah terdaftar&nbsp;🎉</h1>
           <p className="ld-sub" style={{ marginBottom: 18 }}>
             Tinggal satu langkah lagi: chat admin buat nentuin jadwal Zoom-nya. Sebutin kode
-            daftarmu, <strong style={{ color: 'var(--indigo)' }}>{kode}</strong>.
+            daftarmu, <strong style={{ color: 'var(--indigo)', whiteSpace: 'nowrap' }}>{kode}</strong>.
           </p>
           <TombolWa href={waUrl(pesan)}>Chat admin sekarang</TombolWa>
         </div>
@@ -192,7 +192,7 @@ export default function KonsultasiForm() {
         </div>
 
         <div className="ld-field">
-          <span className="ld-tanya">Semester</span>
+          <span className="ld-tanya">Kamu semester berapa?</span>
           <Chips
             opsi={SEMESTER.map((s) => ({ value: s, label: s }))}
             nilai={semester}
@@ -206,7 +206,10 @@ export default function KonsultasiForm() {
         </div>
 
         <div className="ld-field">
-          <span className="ld-tanya">Yang paling bikin pusing sekarang</span>
+          <span className="ld-tanya">
+            Apa yang paling bikin pusing sekarang?{' '}
+            <span className="ld-opsional">(boleh pilih lebih dari satu)</span>
+          </span>
           <ChipsBanyak opsi={MASALAH} nilai={masalah} onUbah={setMasalah} />
         </div>
 
@@ -227,7 +230,7 @@ export default function KonsultasiForm() {
         </div>
 
         <div className="ld-field">
-          <span className="ld-tanya">Enaknya konsultasi jam berapa?</span>
+          <span className="ld-tanya">Enaknya konsultasi kapan?</span>
           <Chips opsi={WAKTU} nilai={waktu} onPilih={setWaktu} />
         </div>
 
