@@ -335,7 +335,7 @@ export default function ProyeksiKuis() {
 
             <button type="submit" className="ld-tombol" disabled={kirim}>
               {kirim ? 'Menghitung…' : 'Lihat hasilku'}
-              {!kirim && <ArrowRight size={17} style={{ marginLeft: 8, verticalAlign: -3 }} />}
+              {!kirim && <ArrowRight size={17} />}
             </button>
 
             {galat && <p className="ld-galat">{galat}</p>}
