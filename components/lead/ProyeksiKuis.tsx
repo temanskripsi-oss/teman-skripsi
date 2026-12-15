@@ -16,7 +16,7 @@ import {
   waValid,
   type HasilProyeksi,
 } from '@/lib/lead'
-import { Chips, Honeypot, Logo, TombolWa } from '@/components/lead/Dasar'
+import { Chips, Foto, Honeypot, Logo, TombolWa } from '@/components/lead/Dasar'
 
 const HAMBATAN = [
   'Judul',
@@ -181,16 +181,27 @@ export default function ProyeksiKuis() {
   /* Layar pembuka */
   if (langkah === 0) {
     return (
-      <div className="ld-wrap">
+      <div className="ld-wrap ld-wrap--lebar">
         <Logo />
-        <span className="ld-label">Cek cepat · 1 menit</span>
-        <h1>Kapan Kamu Wisuda?</h1>
-        <p className="ld-sub">
-          Jawab 6 pertanyaan, dapet perkiraan bulan sidang &amp; wisudamu. Cuma 1 menit.
-        </p>
-        <button type="button" className="ld-tombol" onClick={() => setLangkah(1)}>
-          Mulai cek
-        </button>
+        <div className="ld-dua">
+          <div className="ld-kiri">
+            <span className="ld-label">Cek cepat · 1 menit</span>
+            <h1>Kapan Kamu Wisuda?</h1>
+            <p className="ld-sub">
+              Jawab 6 pertanyaan, dapet perkiraan bulan sidang &amp; wisudamu. Cuma 1 menit.
+            </p>
+            <button type="button" className="ld-tombol" onClick={() => setLangkah(1)}>
+              Mulai cek
+            </button>
+          </div>
+          <Foto
+            className="ld-foto--pembuka"
+            prioritas
+            src="/graduates/Amalia-wisuda.jpeg"
+            alt="Amalia, alumni Teman Skripsi, pada hari wisudanya"
+            keterangan="Amalia, Psikologi UIN Raden Intan Lampung. Hari wisuda."
+          />
+        </div>
       </div>
     )
   }
