@@ -51,7 +51,11 @@ export function waValid(wa: string) {
   return /^(08|62)\d{8,12}$/.test(angka) && angka.length >= 10 && angka.length <= 14
 }
 
-/** Dibaca dari ?src= di link bio. Kosong berarti "lainnya". */
+/**
+ * Link bio dipakai polos, tanpa ?src=, jadi nilainya hampir selalu "lainnya".
+ * Pembacanya tetap ada supaya menambahkan ?src=ig di link langsung jalan
+ * kalau suatu saat mau tahu lead datang dari channel mana.
+ */
 export function bacaSrc(): string {
   if (typeof window === 'undefined') return 'lainnya'
   const nilai = new URLSearchParams(window.location.search).get('src')?.trim()
