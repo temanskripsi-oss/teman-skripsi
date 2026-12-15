@@ -13,7 +13,7 @@ import {
   waUrl,
   waValid,
 } from '@/lib/lead'
-import { Chips, ChipsBanyak, Honeypot, Logo, TombolWa } from '@/components/lead/Dasar'
+import { Chips, ChipsBanyak, Foto, Honeypot, Logo, TombolWa } from '@/components/lead/Dasar'
 
 const MASALAH = [
   'Judul ditolak',
@@ -125,25 +125,35 @@ export default function KonsultasiForm() {
   }
 
   return (
-    <div className="ld-wrap">
+    <div className="ld-wrap ld-wrap--lebar">
       <Logo />
 
-      <span className="ld-label">Gratis · Via Zoom</span>
-      <h1>Konsultasi Skripsi Gratis 60 Menit</h1>
-      <p className="ld-sub">
-        1 sesi Zoom 60 menit bareng mentor. Bebas tanya apa aja soal skripsimu.
-      </p>
+      <div className="ld-dua">
+        <div className="ld-kiri">
+          <span className="ld-label">Gratis · Via Zoom</span>
+          <h1>Konsultasi Skripsi Gratis 60 Menit</h1>
+          <p className="ld-sub">
+            1 sesi Zoom 60 menit bareng mentor. Bebas tanya apa aja soal skripsimu.
+          </p>
 
-      <ul className="ld-poin">
-        {POIN.map((p) => (
-          <li key={p}>
-            <Check size={17} strokeWidth={2.6} />
-            {p}
-          </li>
-        ))}
-      </ul>
+          <ul className="ld-poin">
+            {POIN.map((p) => (
+              <li key={p}>
+                <Check size={17} strokeWidth={2.6} />
+                {p}
+              </li>
+            ))}
+          </ul>
 
-      <form className="ld-kartu" onSubmit={onSubmit} noValidate>
+          <Foto
+            className="ld-foto--layarlebar"
+            src="/graduates/Nadila Kurnia Sari-sidang akhir.jpeg"
+            alt="Nadila Kurnia Sari, alumni Teman Skripsi, memakai selempang kelulusan"
+            keterangan="Nadila Kurnia Sari, PGMI UIN Raden Intan Lampung. Sidang akhir."
+          />
+        </div>
+
+        <form className="ld-kartu ld-kanan" onSubmit={onSubmit} noValidate>
         <div className="ld-field">
           <label htmlFor="nama">Nama panggilan</label>
           <input
@@ -253,7 +263,8 @@ export default function KonsultasiForm() {
             </div>
           </>
         )}
-      </form>
+        </form>
+      </div>
     </div>
   )
 }
