@@ -13,30 +13,6 @@ export function Logo() {
 }
 
 /** Input tersembunyi penangkal bot. Selalu dikirim kosong. */
-/** Foto nyata dari arsip alumni Teman Skripsi. */
-export function Foto({
-  src,
-  alt,
-  keterangan,
-  className = '',
-  prioritas = false,
-}: {
-  src: string
-  alt: string
-  keterangan?: string
-  className?: string
-  prioritas?: boolean
-}) {
-  return (
-    <figure className={`ld-foto ${className}`}>
-      <div className="ld-foto-bingkai">
-        <Image src={src} alt={alt} fill priority={prioritas} sizes="(min-width: 900px) 340px, 280px" />
-      </div>
-      {keterangan && <figcaption>{keterangan}</figcaption>}
-    </figure>
-  )
-}
-
 export function Honeypot({
   value,
   onChange,
