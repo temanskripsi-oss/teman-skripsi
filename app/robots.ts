@@ -5,8 +5,11 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      /* /form adalah alat kerja internal mentor dan mahasiswa, bukan halaman jualan. */
-      disallow: '/form',
+      /*
+       * /form alat kerja internal mentor dan mahasiswa.
+       * Dua halaman lead magnet hanya dibuka dari link bio, bukan dari pencarian.
+       */
+      disallow: ['/form', '/konsultasi-gratis', '/proyeksi-kapan-wisuda'],
     },
   }
 }

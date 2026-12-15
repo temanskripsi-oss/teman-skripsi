@@ -1,0 +1,343 @@
+/* Tema halaman lead magnet. Terpisah dari situs utama: tanpa navbar, tanpa footer. */
+
+.ld {
+  --ungu: #7868e8;
+  /* Sedikit lebih pekat, khusus bidang berisi teks putih, supaya kontrasnya lolos WCAG AA. */
+  --ungu-pekat: #6a59dd;
+  --indigo: #383898;
+  --lime: #eafe67;
+  --hijau: #1faa59;
+  --bg: #fbfaff;
+  --garis: #e9e5fb;
+  --teks: #3f3f5a;
+  --redup: #6b6a88;
+
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--teks);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+.ld h1,
+.ld h2,
+.ld h3,
+.ld .judul {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  color: var(--indigo);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.ld-wrap {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px 18px 56px;
+}
+
+.ld-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+.ld-logo span {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--indigo);
+}
+
+.ld-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--indigo);
+  background: var(--lime);
+  padding: 5px 11px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.ld h1 {
+  font-size: 27px;
+  font-weight: 800;
+  margin: 0 0 10px;
+}
+.ld-sub {
+  color: var(--redup);
+  margin: 0 0 22px;
+}
+
+.ld-kartu {
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: 20px;
+  padding: 20px 18px;
+}
+
+.ld-poin {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ld-poin li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14.5px;
+}
+.ld-poin svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--ungu);
+}
+
+.ld-field {
+  margin-bottom: 18px;
+}
+.ld-field > label,
+.ld-field > .ld-tanya {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--indigo);
+  margin-bottom: 8px;
+}
+.ld-opsional {
+  font-weight: 500;
+  color: var(--redup);
+}
+
+.ld input[type='text'],
+.ld input[type='tel'],
+.ld select,
+.ld textarea {
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: 13px;
+  padding: 13px 14px;
+  font: inherit;
+  color: var(--teks);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.ld input::placeholder,
+.ld textarea::placeholder {
+  color: #8d8ba8;
+}
+.ld input:focus,
+.ld select:focus,
+.ld textarea:focus {
+  border-color: var(--ungu);
+  box-shadow: 0 0 0 3px rgba(120, 104, 232, 0.14);
+}
+.ld textarea {
+  resize: vertical;
+  min-height: 92px;
+}
+
+.ld-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ld-chip {
+  appearance: none;
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: 999px;
+  padding: 11px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--teks);
+  cursor: pointer;
+  transition: all 0.15s;
+  min-height: 46px;
+  min-width: 48px;
+}
+.ld-chip:hover {
+  border-color: #cfc6f6;
+}
+.ld-chip[aria-pressed='true'],
+.ld-chip[data-aktif='true'] {
+  background: var(--ungu-pekat);
+  border-color: var(--ungu-pekat);
+  color: #fff;
+  font-weight: 600;
+}
+
+.ld-hitung {
+  font-size: 12px;
+  color: var(--redup);
+  text-align: right;
+  margin-top: 5px;
+}
+
+.ld-tombol {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 16px 20px;
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--ungu-pekat);
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.15s;
+  min-height: 54px;
+}
+.ld-tombol:hover:not(:disabled) {
+  filter: brightness(1.07);
+}
+.ld-tombol:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.ld-tombol:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.ld-tombol--wa {
+  background: var(--hijau);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+}
+
+.ld-catatan {
+  font-size: 12.5px;
+  color: var(--redup);
+  text-align: center;
+  margin-top: 11px;
+}
+.ld-galat {
+  font-size: 13.5px;
+  color: #d4453f;
+  margin-top: 11px;
+  text-align: center;
+}
+
+.ld-progres {
+  height: 6px;
+  background: #ece9fb;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.ld-progres i {
+  display: block;
+  height: 100%;
+  background: var(--ungu);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+.ld-langkah {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: var(--redup);
+  margin-bottom: 20px;
+}
+.ld-kembali {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--ungu);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ld-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 13px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.ld-angka {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--indigo);
+}
+
+.ld-kunci {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--garis);
+  background: #fff;
+  margin-top: 18px;
+}
+.ld-kunci-isi {
+  padding: 20px 18px;
+  filter: blur(4px);
+  user-select: none;
+  pointer-events: none;
+}
+.ld-kunci-tutup {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: rgba(251, 250, 255, 0.72);
+  color: var(--indigo);
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  padding: 0 18px;
+}
+
+.ld-tautan {
+  color: var(--ungu);
+  font-weight: 600;
+}
+
+.ld-sukses-ikon {
+  width: 54px;
+  height: 54px;
+  border-radius: 17px;
+  background: #f1eefe;
+  color: var(--ungu);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.ld-honeypot {
+  display: none !important;
+}
+
+@media (min-width: 560px) {
+  .ld h1 {
+    font-size: 32px;
+  }
+  .ld-wrap {
+    padding: 28px 22px 64px;
+  }
+  .ld-kartu {
+    padding: 24px 22px;
+  }
+}

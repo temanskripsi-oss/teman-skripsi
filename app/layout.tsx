@@ -10,6 +10,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.temanskripsi.id'),
   title: "Teman Skripsi | Skripsi itu gampang. Asal sama orang yang tepat.",
   description: "1.200+ mahasiswa se-Indonesia sudah buktiin. Bimbingan skripsi online terpercaya dengan mentor berpengalaman.",
 };
