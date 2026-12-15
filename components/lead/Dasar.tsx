@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { MessageCircle } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 
 export function Logo() {
   return (
@@ -94,7 +94,7 @@ export function ChipsBanyak({
 export function TombolWa({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <a href={href} target="_blank" rel="noopener noreferrer" className="ld-tombol ld-tombol--wa">
-      <MessageCircle size={18} />
+      <LogoWa size={19} />
       {children}
     </a>
   )

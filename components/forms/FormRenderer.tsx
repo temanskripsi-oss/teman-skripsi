@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
-import { ArrowLeft, Printer, MessageCircle, Eraser, Check, Info } from 'lucide-react'
+import { ArrowLeft, Printer, Eraser, Check, Info } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 import FieldControl, { emptyValue } from './FormFields'
 import type { FormDef, FormValues, FieldValue, Field } from '@/lib/forms/types'
 
@@ -244,7 +245,7 @@ export default function FormRenderer({ form }: { form: FormDef }) {
             <Printer size={15} /> Download PDF
           </button>
           <button type="button" className="fm-btn fm-btn-wa" onClick={kirimWA}>
-            <MessageCircle size={15} /> Kirim ke WhatsApp
+            <LogoWa size={15} /> Kirim ke WhatsApp
           </button>
           <button type="button" className="fm-btn fm-btn-ghost" onClick={kosongkan}>
             <Eraser size={15} /> Kosongkan form

@@ -113,10 +113,10 @@ export default function KonsultasiForm() {
           <div className="ld-sukses-ikon">
             <PartyPopper size={24} />
           </div>
-          <h1 style={{ fontSize: 25 }}>Kamu udah terdaftar 🎉</h1>
+          <h1 style={{ fontSize: 25 }}>Selamat, kamu udah terdaftar 🎉</h1>
           <p className="ld-sub" style={{ marginBottom: 18 }}>
-            Biar jadwalnya cepet dikunci, chat admin sekarang. Kode daftarmu:{' '}
-            <strong style={{ color: 'var(--indigo)' }}>{kode}</strong>
+            Tinggal satu langkah lagi: chat admin buat nentuin jadwal Zoom-nya. Sebutin kode
+            daftarmu, <strong style={{ color: 'var(--indigo)' }}>{kode}</strong>.
           </p>
           <TombolWa href={waUrl(pesan)}>Chat admin sekarang</TombolWa>
         </div>

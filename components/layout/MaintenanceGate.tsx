@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { waLink, WA_TAMPIL } from '@/lib/produk'
-import { Wrench, MessageCircle } from 'lucide-react'
+import { Wrench } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 
 /**
  * Lapisan pengumuman maintenance.
@@ -67,7 +68,7 @@ export default function MaintenanceGate({ children }: { children: React.ReactNod
             rel="noopener noreferrer"
             className="group inline-flex w-full items-center justify-center gap-2 bg-[#1faa59] hover:bg-[#188f4a] text-white font-bold px-7 py-4 rounded-2xl transition-all hover:shadow-xl hover:-translate-y-0.5 cursor-pointer"
           >
-            <MessageCircle size={18} />
+            <LogoWa size={18} />
             Chat WhatsApp
           </a>
           <p className="text-[#1E1B4B] text-sm font-semibold mt-3">{WA_TAMPIL}</p>

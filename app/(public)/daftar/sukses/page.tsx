@@ -1,4 +1,5 @@
-import { CheckCircle, Mail, MessageCircle } from 'lucide-react'
+import { CheckCircle, Mail } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 import Link from 'next/link'
 
 export default function SuksesPage() {
@@ -24,7 +25,9 @@ export default function SuksesPage() {
               </div>
             </div>
             <div className="flex items-start gap-3 bg-[#f4f8ff] rounded-xl p-4 border border-[#2232dd]/10">
-              <MessageCircle size={18} className="text-[#2232dd] flex-shrink-0 mt-0.5" />
+              <span className="text-[#2232dd] flex-shrink-0 mt-0.5">
+                <LogoWa size={18} />
+              </span>
               <div>
                 <p className="text-sm font-semibold text-[#1E1B4B]">Gabung Grup WhatsApp</p>
                 <p className="text-xs text-[#9CA3AF] mt-0.5">Admin akan menghubungi kamu via WhatsApp dengan info batch.</p>
