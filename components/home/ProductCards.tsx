@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { ArrowRight, Check, MessageCircle } from 'lucide-react'
+import { ArrowRight, Check } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 import { PRODUK, TANGGA_HARGA, waLink } from '@/lib/produk'
 
 export default function ProductCards() {
@@ -141,7 +142,7 @@ export default function ProductCards() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-[#1faa59] font-semibold hover:underline cursor-pointer"
           >
-            <MessageCircle size={14} />
+            <LogoWa size={14} />
             Konsultasi skripsi gratis
           </a>
         </p>

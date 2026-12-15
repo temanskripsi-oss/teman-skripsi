@@ -3,7 +3,8 @@ import QuickStats, { type Stat } from '@/components/program/QuickStats'
 import StickyNavTabs from '@/components/program/StickyNavTabs'
 import StickyPricingCard from '@/components/program/StickyPricingCard'
 import FAQ from '@/components/product/FAQ'
-import { ArrowRight, Check, Clock, MessageCircle, Users, Video } from 'lucide-react'
+import { ArrowRight, Check, Clock, Users, Video } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 import type { Produk } from '@/lib/produk'
 import { waLink } from '@/lib/produk'
 
@@ -157,7 +158,7 @@ export default function ProgramPage({ produk, headline, sub, trusts, stats, faqs
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 bg-[#1faa59] hover:bg-[#19934d] text-white font-bold px-8 py-4 rounded-2xl transition-all hover:shadow-xl hover:-translate-y-0.5 cursor-pointer"
             >
-              <MessageCircle size={18} />
+              <LogoWa size={18} />
               Konsultasi skripsi gratis
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </a>

@@ -1,7 +1,8 @@
 'use client'
 import { useState } from 'react'
 import Image from 'next/image'
-import { GraduationCap, CheckCircle, Loader2, MessageCircle, Copy, Check, Tag, X } from 'lucide-react'
+import { GraduationCap, CheckCircle, Loader2, Copy, Check, Tag, X } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 import { getNextBatch } from '@/lib/mayar'
 
 const INPUT = 'w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-[#2232dd]/30 focus:border-[#2232dd] transition-all placeholder:text-gray-400'
@@ -151,7 +152,7 @@ export default function DaftarPage() {
 
           <a href={`https://wa.me/${ADMIN_WA}?text=${waMessage}`} target="_blank" rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 w-full bg-[#16a34a] text-white py-3.5 rounded-xl font-bold text-sm hover:bg-[#15803d] transition-colors">
-            <MessageCircle size={16} /> Konfirmasi via WhatsApp Admin
+            <LogoWa size={16} /> Konfirmasi via WhatsApp Admin
           </a>
           <p className="text-center text-[#9CA3AF] text-[11px] mt-3">Akses dashboard aktif setelah pembayaran diverifikasi admin</p>
         </div>

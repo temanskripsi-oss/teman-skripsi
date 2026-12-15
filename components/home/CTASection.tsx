@@ -1,4 +1,5 @@
-import { ArrowRight, MessageCircle } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
+import LogoWa from '@/components/ui/LogoWa'
 import { waLink } from '@/lib/produk'
 
 export default function CTASection() {
@@ -24,7 +25,7 @@ export default function CTASection() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a href={waLink()} target="_blank" rel="noopener noreferrer"
             className="group inline-flex items-center gap-2.5 bg-white hover:bg-gray-50 text-[#1E1B4B] font-bold px-10 py-4 rounded-2xl text-lg transition-all duration-250 hover:shadow-2xl hover:shadow-white/10 hover:-translate-y-0.5 cursor-pointer">
-            <MessageCircle size={20} />
+            <LogoWa size={20} />
             Konsultasi skripsi gratis
             <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
           </a>
