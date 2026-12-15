@@ -170,7 +170,7 @@ export default function ProyeksiKuis() {
 
         <p style={{ textAlign: 'center', marginTop: 22, fontSize: 14 }}>
           Mau dibahas langsung?{' '}
-          <Link href={`/konsultasi-gratis?src=${encodeURIComponent(src)}`} className="ld-tautan">
+          <Link href="/konsultasi-gratis" className="ld-tautan">
             Daftar konsultasi gratis
           </Link>
         </p>
