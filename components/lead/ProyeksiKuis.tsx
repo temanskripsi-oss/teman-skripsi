@@ -162,6 +162,11 @@ export default function ProyeksiKuis() {
         </div>
 
         <p className="ld-catatan">
+          Kode laporanmu{' '}
+          <strong style={{ color: 'var(--indigo)', whiteSpace: 'nowrap' }}>{kode}</strong>. Sebutin
+          kode ini kalau kamu chat admin sendiri.
+        </p>
+        <p className="ld-catatan" style={{ marginTop: 6 }}>
           Angka ini perkiraan dari jawabanmu, bukan jaminan kelulusan.
         </p>
 
