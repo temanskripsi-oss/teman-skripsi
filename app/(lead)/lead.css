@@ -185,6 +185,12 @@
 
 .ld-tombol {
   width: 100%;
+  /* Flex, bukan teks biasa: preflight Tailwind bikin svg jadi display:block,
+     jadi ikon di dalam tombol kelempar ke baris bawah kalau pakai inline. */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   border: none;
   border-radius: 15px;
   padding: 16px 20px;
@@ -209,9 +215,6 @@
 }
 .ld-tombol--wa {
   background: var(--hijau);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   gap: 9px;
   text-decoration: none;
 }
